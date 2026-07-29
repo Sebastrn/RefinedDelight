@@ -3,6 +3,8 @@
   "landing_text": "book.refineddelight.guide.landing",
   "show_progress": false,
   "version": 1,
+  "book_texture": "refineddelight:textures/gui/book.png",
+  "model": "refineddelight:guidebook",
   "i18n": true,
   "use_resource_pack": true,
   "index_icon": "refineddelight:wireless_cooking_pot",
