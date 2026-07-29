@@ -130,7 +130,7 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
     private RootStorage rootStorage;
     private int ticksSinceNetworkRefresh = NETWORK_REFRESH_INTERVAL;
 
-    /** Container-data slots synced to the menu: cookTime, cookTimeTotal, connected, energy%. */
+    /** Container-data slots synced to the menu: cookTime, cookTimeTotal, link state, energy%, containerRequestFailures. */
     public static final int DATA_SLOTS = 5;
     /** Bumped whenever a container request finds nothing, so the screen can flash the button red. */
     private int containerRequestFailures;
@@ -314,8 +314,8 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
             }
         }
         // Items already sitting in the pot's own input slots count too. On a recipe click the pot returns them (to the
-        // player first) and re-pulls them into the batch, so they are as available to a craft as anything in your bag —
-        // this is what a partially hand-loaded pot needs. A fluid-conjured bucket is not real returnable stock, so it is
+        // network first, inventory as fallback) and re-pulls them into the batch, so they are as available to a craft as anything in your bag.
+        // This is what a partially hand-loaded pot needs. A fluid-conjured bucket is not real returnable stock, so it is
         // skipped. The one recipe these are NOT counted for is the one currently loaded (below): its input IS its
         // committed batch, which a re-click tops up rather than returns.
         for (int i = 0; i < INPUT_SLOTS; i++) {
@@ -577,18 +577,6 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
         return false;
     }
 
-    /**
-     * Fill the (empty) input slots with the ingredients of {@code recipe}. Each ingredient is sourced, in order of
-     * preference, from: a matching <em>item</em> in the RS network; the matching <em>fluid</em> in the network if the
-     * ingredient accepts a filled bucket (milk/water); or the open menu's player inventory.
-     *
-     * <p>The player inventory is a real source, not a display convenience — {@link #computeMaxCraftable} counts it when
-     * it tells the recipe list "Can make: 5", so cooking has to be able to reach the same items or that count lies.
-     * Only network-sourced ingredients cost battery; taking an item the player is holding involves no network access.
-     *
-     * <p>Everything is planned against a working copy before anything is consumed, so a craft that cannot complete
-     * spends no battery and leaves the pot empty rather than half-filled.
-     */
     /**
      * Load a whole batch of {@code requested} crafts into the pot in one go, then hand ownership to the pot: from here
      * the cook needs only heat, touching neither the network nor the player again.
@@ -995,9 +983,10 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
     }
 
     /**
-     * Send one slot's contents outward. {@code playerFirst} chooses the order: the recipe switch prefers the player
-     * (Farmer's Delight behaviour), the send-to-network button prefers the network. Either way the floor is the last
-     * resort, so nothing is ever destroyed.
+     * Send one slot's contents outward. {@code playerFirst} chooses the order: true tries the player's inventory
+     * before the network, false the network before the player. Both current callers (the recipe switch and the
+     * send-to-network button) pass false, so ingredients go to the network first with the player's inventory as the
+     * fallback. Either way the floor is the last resort, so nothing is ever destroyed.
      */
     private void releaseSlot(int slot, @Nullable Player player, boolean playerFirst) {
         // A bucket conjured from a network fluid was never a real item; the bucket is voided, but the fluid inside it

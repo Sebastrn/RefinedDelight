@@ -39,8 +39,11 @@ public final class RDAttachments {
     }
 
     /**
-     * Recipe-panel view settings: the panel's open/closed state and its "craftable only" filter — the same two booleans
-     * vanilla's {@code RecipeBookSettings} keeps per recipe-book type.
+     * Recipe-panel view settings: the panel's open/closed state, its "craftable only" filter and the name-sort mode,
+     * an extension of the two booleans vanilla's {@code RecipeBookSettings} keeps per recipe-book type.
+     *
+     * <p>The search query is deliberately <em>not</em> here: it is a momentary lookup, not a preference, so it lives on
+     * the screen and clears when the GUI closes.
      */
     public record PotViewSettings(boolean panelOpen, boolean filterCraftableOnly, int sortMode) {
 
