@@ -7,6 +7,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.InterModEnqueueEvent;
 import sebastrn.refineddelight.integration.theoneprobe.TheOneProbeAddon;
+import net.minecraft.core.Direction;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import sebastrn.refineddelight.config.ServerConfig;
@@ -41,12 +42,23 @@ public final class RefinedDelight {
         modEventBus.addListener(this::enqueueIMC);
     }
 
-    /** Expose the Wireless Cooking Pot's battery as a Forge energy store so it charges from any FE source. */
+    /**
+     * Expose the Wireless Cooking Pot's battery as a Forge energy store so it charges from any FE source: the ITEM cap
+     * lets it charge in a player's inventory (wireless chargers, an FE charging slot), and the BLOCK cap lets a placed
+     * pot be charged by energy cables (Mekanism, Flux, any FE transport) — which is also what makes those cables
+     * visually connect to it.
+     */
     private void registerCapabilities(RegisterCapabilitiesEvent event) {
         event.registerItem(
                 Capabilities.EnergyStorage.ITEM,
                 (stack, ctx) -> new WirelessCookingPotItem.PotEnergyStorage(stack),
                 RDItems.WIRELESS_COOKING_POT.get());
+        // Only the four horizontal faces accept a cable: a connection into the pot's top would clash with the meal
+        // spout, and its bottom sits on the heat source, so both are refused (null). A sideless query still resolves.
+        event.registerBlockEntity(
+                Capabilities.EnergyStorage.BLOCK,
+                RDBlockEntities.WIRELESS_COOKING_POT.get(),
+                (be, side) -> side == Direction.UP || side == Direction.DOWN ? null : be.getEnergyStorage());
     }
 
     /**

@@ -12,7 +12,7 @@
 
   "jei.refineddelight.wireless_cooking_pot.1": "A Farmer's Delight cooking pot that draws its ingredients from a Refined Storage network. It still needs a heat source beneath it to cook.",
   "jei.refineddelight.wireless_cooking_pot.2": "Bind it with sneak + right-click on any block of your Refined Storage network. The network needs a Wireless Transmitter in range for the pot to connect. Pick a recipe from the panel and the pot pulls everything it needs — from your inventory first, then the network.",
-  "jei.refineddelight.wireless_cooking_pot.3": "Meals stay in the pot until you give it serving containers, by hand or with the request button. Only items pulled from the network cost battery.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Meals stay in the pot until you give it serving containers, by hand or with the request button. Only items pulled from the network cost battery. Charge the battery from any FE source, or with an energy cable against a placed pot's side.",
 
   "book.refineddelight.guide.name": "Refined Delight",
   "book.refineddelight.guide.landing": "Farmer's Delight cooking, wired into a Refined Storage network. $(br2)Everything the vanilla cooking pot does, plus ingredients on tap from storage.",
@@ -29,5 +29,5 @@
   "entry.refineddelight.wireless_cooking_pot.serving.title": "Serving",
   "entry.refineddelight.wireless_cooking_pot.serving": "Cooked meals collect inside the pot — up to $(thing)64$(), however small the meal's own stack size.$(br2)They only come out when the recipe's $(thing)serving container$() is provided: place bowls or bottles in the container slot, or press the $(thing)request$() button to pull them from the network.$(br2)Break the pot and any waiting meal travels inside it.",
   "entry.refineddelight.wireless_cooking_pot.battery.title": "Battery",
-  "entry.refineddelight.wireless_cooking_pot.battery": "The pot carries its own battery, charged from any $(thing)Forge Energy$() source.$(br2)It pays for $(o)network access only$(): items taken from your own inventory are free, and cooking itself costs nothing. Holding the link open draws a small idle trickle.$(br2)The battery and the binding both survive breaking and replacing the pot."
+  "entry.refineddelight.wireless_cooking_pot.battery": "The pot carries its own battery, charged from any $(thing)Forge Energy$() source, including an $(thing)energy cable$() run into the side of a placed pot.$(br2)It pays for $(o)network access only$(): items taken from your own inventory are free, and cooking itself costs nothing. Holding the link open draws a small idle trickle.$(br2)The battery and the binding both survive breaking and replacing the pot."
 }

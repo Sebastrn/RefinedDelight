@@ -46,6 +46,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.fluids.FluidUtil;
@@ -120,6 +121,51 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
 
     /** Battery, in FE. Carried in/out via the item on place/break; drained when pulling from the network. */
     private long energy;
+
+    /**
+     * Forge-Energy view of the pot's battery for a <em>placed</em> pot, so cables (Mekanism, Flux, any FE source) can
+     * charge it in the world — the block-level counterpart of the item's {@link WirelessCookingPotItem.PotEnergyStorage}.
+     * Receive-only: a cable tops the battery up but can never siphon it back out. RS energy is 1:1 with FE, so no
+     * conversion is needed. Registered against {@link net.neoforged.neoforge.capabilities.Capabilities.EnergyStorage#BLOCK}
+     * in {@link RefinedDelight}. Exposing it is also what makes cables visually connect to the block.
+     */
+    private final IEnergyStorage energyStorage = new IEnergyStorage() {
+        @Override
+        public int receiveEnergy(int maxReceive, boolean simulate) {
+            long room = Math.max(0L, getMaxEnergy() - energy);
+            int accepted = (int) Math.min(maxReceive, room);
+            if (!simulate && accepted > 0) {
+                energy += accepted;
+                setChanged();
+            }
+            return accepted;
+        }
+
+        @Override
+        public int extractEnergy(int maxExtract, boolean simulate) {
+            return 0;
+        }
+
+        @Override
+        public int getEnergyStored() {
+            return (int) Math.min(Integer.MAX_VALUE, energy);
+        }
+
+        @Override
+        public int getMaxEnergyStored() {
+            return (int) Math.min(Integer.MAX_VALUE, getMaxEnergy());
+        }
+
+        @Override
+        public boolean canExtract() {
+            return false;
+        }
+
+        @Override
+        public boolean canReceive() {
+            return true;
+        }
+    };
 
     // --- Network binding state ---
     @Nullable
@@ -216,6 +262,11 @@ public class WirelessCookingPotBlockEntity extends BlockEntity implements MenuPr
 
     public long getMaxEnergy() {
         return cfg().getBatteryCapacity();
+    }
+
+    /** Receive-only Forge-Energy view of the battery, exposed to cables on a placed pot. See {@link #energyStorage}. */
+    public IEnergyStorage getEnergyStorage() {
+        return energyStorage;
     }
 
     private int energyPercent() {
