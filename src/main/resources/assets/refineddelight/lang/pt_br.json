@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Panela Sem Fio",
+  "gui.refineddelight.recipes": "Receitas",
+  "tooltip.refineddelight.bound": "Vinculada à rede do Refined Storage",
+  "tooltip.refineddelight.unbound": "Não vinculada a uma rede",
+  "tooltip.refineddelight.stored_energy": "Energia armazenada: %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Vinculada",
+  "tooltip.refineddelight.unlinked": "Desvinculada",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Panela Sem Fio",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Uma panela do Farmer's Delight que puxa seus ingredientes de uma rede do Refined Storage. Ela ainda precisa de uma fonte de calor embaixo para cozinhar.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Vincule-a agachando e clicando com o botão direito em qualquer bloco da sua rede do Refined Storage. A rede precisa de um Transmissor Sem Fio no alcance para a panela se conectar. Escolha uma receita no painel e a panela puxa tudo o que precisa, primeiro do seu inventário, depois da rede.",
+  "jei.refineddelight.wireless_cooking_pot.3": "As refeições ficam na panela até você fornecer recipientes de servir, à mão ou com o botão de solicitar. Só os itens puxados da rede consomem bateria. Carregue a bateria de qualquer fonte de FE, ou com um cabo de energia encostado na lateral de uma panela colocada.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "A culinária do Farmer's Delight, conectada a uma rede do Refined Storage. $(br2)Tudo o que a panela comum faz, além de ingredientes à disposição direto do armazenamento.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "A Panela Sem Fio: vincular, cozinhar e servir.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Panela Sem Fio",
+  "entry.refineddelight.wireless_cooking_pot.intro": "A $(item)Panela Sem Fio$() é uma panela do Farmer's Delight que consegue alcançar uma rede do Refined Storage para pegar seus ingredientes.$(br2)Ela ainda é uma panela: precisa de uma $(thing)fonte de calor$() embaixo, e cozinha as mesmas receitas na mesma velocidade.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Fabricada a partir de uma panela e das peças de uma Grade Sem Fio.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "Vinculando",
+  "entry.refineddelight.wireless_cooking_pot.link": "Segure a panela e $(thing)agache + clique com o botão direito$() em qualquer bloco da sua rede do Refined Storage, o controlador, um cabo, qualquer dispositivo. Isso só diz à panela $(o)qual rede$() usar, então escolha algo que vá ficar no lugar.$(br2)Você precisa agachar: um clique com o botão direito comum abre a tela do próprio bloco.$(br2)Para de fato conectar, a rede precisa de um $(thing)Transmissor Sem Fio$() cujo alcance cubra a panela. Alcance e dimensão são assunto do transmissor, não da panela: equipe-o com $(thing)melhorias de alcance$() e a panela alcança exatamente tão longe quanto qualquer outro dispositivo sem fio daquela rede.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Cozinhando",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Coloque os ingredientes à mão e ela se comporta exatamente como a panela comum.$(br2)Ou abra o $(thing)painel de receitas$() e clique numa receita: a panela puxa uma única porção. $(thing)Shift + clique$() puxa quantas ela conseguir segurar de uma vez.$(br2)Os ingredientes vêm $(o)primeiro do seu inventário$(), depois da rede.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Servindo",
+  "entry.refineddelight.wireless_cooking_pot.serving": "As refeições prontas se acumulam dentro da panela, até $(thing)64$(), por menor que seja o tamanho de pilha da própria refeição.$(br2)Elas só saem quando o $(thing)recipiente de servir$() da receita é fornecido: coloque tigelas ou garrafas no slot de recipiente, ou pressione o botão de $(thing)solicitar$() para puxá-las da rede.$(br2)Quebre a panela e qualquer refeição à espera viaja dentro dela.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Bateria",
+  "entry.refineddelight.wireless_cooking_pot.battery": "A panela carrega a própria bateria, carregada por qualquer fonte de $(thing)Forge Energy$(), incluindo um $(thing)cabo de energia$() ligado à lateral de uma panela colocada.$(br2)Ela paga $(o)apenas pelo acesso à rede$(): itens tirados do seu próprio inventário são de graça, e cozinhar em si não custa nada. Manter o vínculo aberto consome um fio de energia em repouso.$(br2)A bateria e o vínculo sobrevivem a quebrar e recolocar a panela."
+}

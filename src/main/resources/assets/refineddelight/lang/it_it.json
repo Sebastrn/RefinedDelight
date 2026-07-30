@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Pentola da Cucina Wireless",
+  "gui.refineddelight.recipes": "Ricette",
+  "tooltip.refineddelight.bound": "Collegata alla rete Refined Storage",
+  "tooltip.refineddelight.unbound": "Non collegata a una rete",
+  "tooltip.refineddelight.stored_energy": "Energia immagazzinata: %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Connessa",
+  "tooltip.refineddelight.unlinked": "Disconnessa",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Pentola da Cucina Wireless",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Una pentola da cucina di Farmer's Delight che attinge i suoi ingredienti da una rete Refined Storage. Necessita comunque di una fonte di calore sotto di sé per cucinare.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Collegala accovacciandoti e facendo clic destro su qualsiasi blocco della tua rete Refined Storage. La rete ha bisogno di un Trasmettitore wireless nel raggio d'azione affinché la pentola si connetta. Scegli una ricetta dal pannello e la pentola preleva tutto ciò che le serve: prima dal tuo inventario, poi dalla rete.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Le pietanze restano nella pentola finché non le fornisci dei contenitori da portata, a mano o con il pulsante di richiesta. Solo gli oggetti prelevati dalla rete consumano batteria. Carica la batteria da qualsiasi fonte FE, o con un cavo di energia a contatto con il lato di una pentola posizionata.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "Cucina di Farmer's Delight, collegata a una rete Refined Storage. $(br2)Tutto ciò che fa la normale pentola da cucina, più gli ingredienti a portata di mano dallo stoccaggio.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "La Pentola da Cucina Wireless: collegamento, cottura e servizio.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Pentola da Cucina Wireless",
+  "entry.refineddelight.wireless_cooking_pot.intro": "La $(item)Pentola da Cucina Wireless$() è una pentola da cucina di Farmer's Delight che può attingere a una rete Refined Storage per i suoi ingredienti.$(br2)Resta comunque una pentola da cucina: necessita di una $(thing)fonte di calore$() sotto di sé e cucina le stesse ricette alla stessa velocità.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Si fabbrica con una pentola da cucina e le parti di una Griglia wireless.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "Collegamento",
+  "entry.refineddelight.wireless_cooking_pot.link": "Tieni in mano la pentola e $(thing)accovacciati + clic destro$() su qualsiasi blocco della tua rete Refined Storage: il Regolatore, un cavo o qualsiasi dispositivo. Questo dice solo alla pentola $(o)quale rete$() usare, quindi scegli qualcosa che resti al suo posto.$(br2)Devi accovacciarti: un normale clic destro apre invece la schermata di quel blocco.$(br2)Per connettersi davvero, la rete ha bisogno di un $(thing)Trasmettitore wireless$() il cui raggio d'azione copra la pentola. La portata e la dimensione sono affari del trasmettitore, non della pentola: dotalo di $(thing)potenziamenti di portata$() e la pentola raggiunge esattamente la stessa distanza di qualsiasi altro dispositivo wireless di quella rete.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Cottura",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Carica gli ingredienti a mano e si comporta esattamente come la pentola normale.$(br2)Oppure apri il $(thing)pannello delle ricette$() e fai clic su una ricetta: la pentola preleva una singola porzione. $(thing)Shift-click$() ne preleva quante ne può contenere in una volta.$(br2)Gli ingredienti provengono $(o)prima dal tuo inventario$(), poi dalla rete.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Servire",
+  "entry.refineddelight.wireless_cooking_pot.serving": "Le pietanze cucinate si raccolgono dentro la pentola, fino a $(thing)64$(), per quanto piccola sia la dimensione della pila della pietanza.$(br2)Escono solo quando viene fornito il $(thing)contenitore da portata$() della ricetta: metti ciotole o bottiglie nello slot del contenitore, oppure premi il pulsante di $(thing)richiesta$() per prelevarle dalla rete.$(br2)Rompi la pentola e qualsiasi pietanza in attesa viaggia al suo interno.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Batteria",
+  "entry.refineddelight.wireless_cooking_pot.battery": "La pentola porta con sé la propria batteria, caricata da qualsiasi fonte di $(thing)Forge Energy$(), incluso un $(thing)cavo di energia$() collegato al lato di una pentola posizionata.$(br2)Paga solo per l'$(o)accesso alla rete$(): gli oggetti presi dal tuo inventario sono gratuiti, e cucinare di per sé non costa nulla. Tenere aperto il collegamento consuma un piccolo flusso costante a riposo.$(br2)Sia la batteria sia il collegamento sopravvivono alla rottura e al riposizionamento della pentola."
+}

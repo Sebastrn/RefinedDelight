@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Olla de Cocina Inalámbrica",
+  "gui.refineddelight.recipes": "Recetas",
+  "tooltip.refineddelight.bound": "Vinculada a la red de Refined Storage",
+  "tooltip.refineddelight.unbound": "No vinculada a una red",
+  "tooltip.refineddelight.stored_energy": "Energía almacenada: %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Conectada",
+  "tooltip.refineddelight.unlinked": "Desconectada",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Olla de Cocina Inalámbrica",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Una olla de cocina de Farmer's Delight que saca sus ingredientes de una red de Refined Storage. Sigue necesitando una fuente de calor debajo para cocinar.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Vincúlala agachándote y haciendo clic derecho en cualquier bloque de tu red de Refined Storage. La red necesita un Transmisor Inalámbrico dentro del alcance para que la olla se conecte. Elige una receta del panel y la olla saca todo lo que necesita: primero de tu inventario y luego de la red.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Las comidas permanecen en la olla hasta que le das recipientes de servir, a mano o con el botón de petición. Solo los objetos sacados de la red consumen batería. Carga la batería desde cualquier fuente de FE o con un cable de energía pegado al lateral de una olla colocada.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "Cocina de Farmer's Delight, conectada a una red de Refined Storage. $(br2)Todo lo que hace la olla de cocina normal, además de ingredientes al instante desde el almacenamiento.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "La Olla de Cocina Inalámbrica: vinculación, cocción y servicio.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Olla de Cocina Inalámbrica",
+  "entry.refineddelight.wireless_cooking_pot.intro": "La $(item)Olla de Cocina Inalámbrica$() es una olla de cocina de Farmer's Delight que puede acceder a una red de Refined Storage para conseguir sus ingredientes.$(br2)Sigue siendo una olla de cocina: necesita una $(thing)fuente de calor$() debajo y cocina las mismas recetas a la misma velocidad.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Se fabrica con una olla de cocina y las piezas de una Rejilla Inalámbrica.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "Vinculación",
+  "entry.refineddelight.wireless_cooking_pot.link": "Sostén la olla y $(thing)agáchate + clic derecho$() en cualquier bloque de tu red de Refined Storage: el Controlador, un cable o cualquier dispositivo. Eso solo le dice a la olla $(o)qué red$() usar, así que elige algo que no se vaya a mover.$(br2)Debes agacharte: un clic derecho normal abre la propia pantalla de ese bloque.$(br2)Para conectarse de verdad, la red necesita un $(thing)Transmisor Inalámbrico$() cuyo alcance cubra la olla. El alcance y la dimensión son cosa del transmisor, no de la olla: equípalo con $(thing)mejoras de alcance$() y la olla llega exactamente igual de lejos que cualquier otro dispositivo inalámbrico de esa red.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Cocción",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Carga los ingredientes a mano y se comporta exactamente como la olla normal.$(br2)O abre el $(thing)panel de recetas$() y haz clic en una receta: la olla saca una única ración. $(thing)Shift-clic$() saca tantas como pueda contener de una vez.$(br2)Los ingredientes salen $(o)primero de tu inventario$() y luego de la red.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Servir",
+  "entry.refineddelight.wireless_cooking_pot.serving": "Las comidas cocinadas se acumulan dentro de la olla, hasta $(thing)64$(), por pequeño que sea el tamaño de pila de la comida.$(br2)Solo salen cuando se proporciona el $(thing)recipiente de servir$() de la receta: coloca cuencos o botellas en la ranura de recipiente, o pulsa el botón de $(thing)petición$() para sacarlos de la red.$(br2)Rompe la olla y cualquier comida en espera viaja dentro de ella.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Batería",
+  "entry.refineddelight.wireless_cooking_pot.battery": "La olla lleva su propia batería, que se carga desde cualquier fuente de $(thing)Forge Energy$(), incluido un $(thing)cable de energía$() conectado al lateral de una olla colocada.$(br2)Solo paga por el $(o)acceso a la red$(): los objetos que sacas de tu propio inventario son gratis, y cocinar en sí no cuesta nada. Mantener el vínculo abierto consume un pequeño goteo en reposo.$(br2)Tanto la batería como la vinculación sobreviven a romper y volver a colocar la olla."
+}

@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Draadloze kookpot",
+  "gui.refineddelight.recipes": "Recepten",
+  "tooltip.refineddelight.bound": "Gebonden aan het Refined Storage-netwerk",
+  "tooltip.refineddelight.unbound": "Niet aan een netwerk gebonden",
+  "tooltip.refineddelight.stored_energy": "Opgeslagen energie: %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Verbonden",
+  "tooltip.refineddelight.unlinked": "Niet verbonden",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Draadloze kookpot",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Een Farmer's Delight-kookpot die zijn ingrediënten uit een Refined Storage-netwerk haalt. Hij heeft nog steeds een warmtebron eronder nodig om te koken.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Bind hem met sluipen + rechtsklikken op een willekeurig blok van je Refined Storage-netwerk. Het netwerk heeft een Draadloze zender binnen bereik nodig om de pot te laten verbinden. Kies een recept in het paneel en de pot haalt alles wat hij nodig heeft, eerst uit je inventaris en dan uit het netwerk.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Maaltijden blijven in de pot totdat je hem serveerhouders geeft, met de hand of met de aanvraagknop. Alleen voorwerpen die uit het netwerk worden gehaald kosten batterij. Laad de batterij op via een willekeurige FE-bron, of met een energiekabel tegen de zijkant van een geplaatste pot.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "Farmer's Delight-koken, verbonden met een Refined Storage-netwerk. $(br2)Alles wat de gewone kookpot doet, plus ingrediënten zo uit de opslag.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "De Draadloze kookpot: binden, koken en serveren.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Draadloze kookpot",
+  "entry.refineddelight.wireless_cooking_pot.intro": "De $(item)Draadloze kookpot$() is een Farmer's Delight-kookpot die voor zijn ingrediënten in een Refined Storage-netwerk kan reiken.$(br2)Het blijft een kookpot: hij heeft een $(thing)warmtebron$() eronder nodig en kookt dezelfde recepten op dezelfde snelheid.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Gemaakt van een kookpot en de onderdelen van een Draadloze Grid.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "Binden",
+  "entry.refineddelight.wireless_cooking_pot.link": "Houd de pot vast en $(thing)sluip + rechtsklik$() op een willekeurig blok van je Refined Storage-netwerk, de Controller, een kabel, elk apparaat. Dat vertelt de pot alleen $(o)welk netwerk$() hij moet gebruiken, dus kies iets dat op zijn plek blijft.$(br2)Je moet sluipen: een gewone rechtsklik opent in plaats daarvan het scherm van dat blok zelf.$(br2)Om echt te verbinden heeft het netwerk een $(thing)Draadloze zender$() nodig waarvan het bereik tot de pot reikt. Bereik en dimensie zijn de zaak van de zender, niet van de pot: rust hem uit met $(thing)bereikupgrades$() en de pot reikt precies zo ver als elk ander draadloos apparaat op dat netwerk.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Koken",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Laad ingrediënten met de hand en hij gedraagt zich precies als de gewone pot.$(br2)Of open het $(thing)receptpaneel$() en klik op een recept: de pot haalt één portie. $(thing)Shift-klik$() haalt er zoveel als hij in één keer kan bevatten.$(br2)Ingrediënten komen $(o)eerst uit je inventaris$(), daarna uit het netwerk.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Serveren",
+  "entry.refineddelight.wireless_cooking_pot.serving": "Bereide maaltijden verzamelen zich in de pot, tot $(thing)64$(), hoe klein de eigen stapelgrootte van de maaltijd ook is.$(br2)Ze komen er pas uit wanneer de $(thing)serveerhouder$() van het recept beschikbaar is: leg kommen of flessen in de houdersleuf, of druk op de $(thing)aanvraag$()knop om ze uit het netwerk te halen.$(br2)Breek de pot en elke wachtende maaltijd gaat mee naar binnen.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Batterij",
+  "entry.refineddelight.wireless_cooking_pot.battery": "De pot draagt zijn eigen batterij, opgeladen vanuit elke $(thing)Forge Energy$()-bron, waaronder een $(thing)energiekabel$() die in de zijkant van een geplaatste pot loopt.$(br2)Hij betaalt alleen voor $(o)netwerktoegang$(): voorwerpen die je uit je eigen inventaris haalt zijn gratis, en het koken zelf kost niets. De verbinding openhouden trekt een klein beetje sluimerstroom.$(br2)De batterij en de binding overleven beide het breken en opnieuw plaatsen van de pot."
+}

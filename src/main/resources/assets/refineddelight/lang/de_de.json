@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Drahtloser Kochtopf",
+  "gui.refineddelight.recipes": "Rezepte",
+  "tooltip.refineddelight.bound": "Mit dem Refined-Storage-Netzwerk verknüpft",
+  "tooltip.refineddelight.unbound": "Mit keinem Netzwerk verknüpft",
+  "tooltip.refineddelight.stored_energy": "Gespeicherte Energie: %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Verknüpft",
+  "tooltip.refineddelight.unlinked": "Nicht verknüpft",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Drahtloser Kochtopf",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Ein Farmer's-Delight-Kochtopf, der seine Zutaten aus einem Refined-Storage-Netzwerk zieht. Zum Kochen braucht er weiterhin eine Hitzequelle darunter.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Verknüpfe ihn mit Schleichen + Rechtsklick auf einen beliebigen Block deines Refined-Storage-Netzwerks. Das Netzwerk braucht einen Funksender in Reichweite, damit der Topf sich verbinden kann. Wähle ein Rezept aus der Rezeptübersicht, und der Topf zieht alles Nötige, zuerst aus deinem Inventar, dann aus dem Netzwerk.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Gerichte bleiben im Topf, bis du ihm Serviergefäße gibst, von Hand oder über den Anforderungsknopf. Nur aus dem Netzwerk gezogene Gegenstände kosten Batterie. Lade die Batterie aus jeder FE-Quelle oder mit einem Energiekabel an der Seite eines platzierten Topfes.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "Farmer's-Delight-Kochen, verdrahtet mit einem Refined-Storage-Netzwerk. $(br2)Alles, was der normale Kochtopf kann, plus Zutaten auf Abruf aus dem Speicher.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "Der Drahtlose Kochtopf: Verknüpfen, Kochen und Servieren.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Drahtloser Kochtopf",
+  "entry.refineddelight.wireless_cooking_pot.intro": "Der $(item)Drahtlose Kochtopf$() ist ein Farmer's-Delight-Kochtopf, der für seine Zutaten in ein Refined-Storage-Netzwerk greifen kann.$(br2)Er ist weiterhin ein Kochtopf: Er braucht eine $(thing)Hitzequelle$() darunter und kocht dieselben Rezepte genauso schnell.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Hergestellt aus einem Kochtopf und den Teilen einer Drahtlosen Konsole.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "Verknüpfen",
+  "entry.refineddelight.wireless_cooking_pot.link": "Halte den Topf und $(thing)Schleichen + Rechtsklick$() auf einen beliebigen Block deines Refined-Storage-Netzwerks, den Kontrollblock, ein Kabel, ein beliebiges Gerät. Das legt nur fest, $(o)welches Netzwerk$() der Topf nutzt, wähle also etwas, das an Ort und Stelle bleibt.$(br2)Du musst schleichen: Ein einfacher Rechtsklick öffnet stattdessen den eigenen Bildschirm dieses Blocks.$(br2)Um sich tatsächlich zu verbinden, braucht das Netzwerk einen $(thing)Funksender$(), dessen Reichweite den Topf abdeckt. Reichweite und Dimension sind Sache des Senders, nicht des Topfes: Rüste ihn mit $(thing)Reichweitenupgrades$() aus, und der Topf reicht genauso weit wie jedes andere drahtlose Gerät in diesem Netzwerk.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Kochen",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Lege Zutaten von Hand ein, und er verhält sich genau wie der normale Kochtopf.$(br2)Oder öffne die $(thing)Rezeptübersicht$() und klicke ein Rezept an: Der Topf zieht eine einzelne Portion. $(thing)Shift-Klick$() zieht so viele, wie er auf einmal fassen kann.$(br2)Zutaten kommen $(o)zuerst aus deinem Inventar$(), dann aus dem Netzwerk.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Servieren",
+  "entry.refineddelight.wireless_cooking_pot.serving": "Fertige Gerichte sammeln sich im Topf, bis zu $(thing)64$(), egal wie klein die Stapelgröße des Gerichts ist.$(br2)Sie kommen erst heraus, wenn das $(thing)Serviergefäß$() des Rezepts bereitliegt: Lege Schüsseln oder Flaschen in den Behälter-Slot oder drücke den $(thing)Anfordern$()-Knopf, um sie aus dem Netzwerk zu ziehen.$(br2)Zerschlägst du den Topf, wandert jedes wartende Gericht in ihm mit.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Batterie",
+  "entry.refineddelight.wireless_cooking_pot.battery": "Der Topf trägt seine eigene Batterie, aufgeladen aus jeder $(thing)Forge Energy$()-Quelle, auch über ein $(thing)Energiekabel$() an der Seite eines platzierten Topfes.$(br2)Sie bezahlt $(o)nur den Netzwerkzugang$(): Gegenstände aus deinem eigenen Inventar sind kostenlos, und das Kochen selbst kostet nichts. Die offene Verknüpfung verbraucht einen kleinen Ruhestrom.$(br2)Batterie und Verknüpfung überstehen beide das Abbauen und erneute Platzieren des Topfes."
+}

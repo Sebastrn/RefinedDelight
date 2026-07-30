@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "無線烹飪鍋",
+  "gui.refineddelight.recipes": "配方",
+  "tooltip.refineddelight.bound": "已綁定到 Refined Storage 網路",
+  "tooltip.refineddelight.unbound": "未綁定到網路",
+  "tooltip.refineddelight.stored_energy": "已儲存能量：%s/%s FE（%s%%）",
+  "tooltip.refineddelight.linked": "已連結",
+  "tooltip.refineddelight.unlinked": "未連結",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "無線烹飪鍋",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "一個從 Refined Storage 網路中抽取食材的 Farmer's Delight 烹飪鍋。它仍然需要下方有熱源才能烹飪。",
+  "jei.refineddelight.wireless_cooking_pot.2": "手持它，潛行 + 右鍵點擊你的 Refined Storage 網路的任意方塊即可綁定。網路需要有一個 Wireless Transmitter 在範圍內，鍋才能連線。從面板中選擇一個配方，鍋便會抽取所需的一切，先從你的物品欄取用，再從網路獲取。",
+  "jei.refineddelight.wireless_cooking_pot.3": "餐點會一直留在鍋中，直到你為它提供盛裝容器，可手動放入或使用請求按鈕。只有從網路中抽取的物品才會消耗電池。可透過任意 FE 來源，或用能量線纜貼著已放置的鍋的側面為電池充能。",
+
+  "book.refineddelight.guide.name": "Refined Delight指南",
+  "book.refineddelight.guide.landing": "將 Farmer's Delight 烹飪接入 Refined Storage 網路。$(br2)原版烹飪鍋能做的一切它都能做，還能隨時從儲存中取用食材。",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "無線烹飪鍋：綁定、烹飪與取用。",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "無線烹飪鍋",
+  "entry.refineddelight.wireless_cooking_pot.intro": "$(item)無線烹飪鍋$() 是一種能夠伸入 Refined Storage 網路獲取食材的 Farmer's Delight 烹飪鍋。$(br2)它仍然是一口烹飪鍋：下方需要 $(thing)熱源$()，烹飪相同的配方，速度也相同。",
+  "entry.refineddelight.wireless_cooking_pot.craft": "由一口烹飪鍋和 Wireless Grid 的部件製成。",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "綁定",
+  "entry.refineddelight.wireless_cooking_pot.link": "手持鍋並 $(thing)潛行 + 右鍵點擊$() 你的 Refined Storage 網路的任意方塊，無論是控制器、線纜還是任意裝置。這只是告訴鍋要使用 $(o)哪個網路$()，所以請選一個不會移動的方塊。$(br2)你必須潛行：普通的右鍵點擊只會打開那個方塊自己的介面。$(br2)要真正建立連線，網路需要有一個 $(thing)Wireless Transmitter$() 的範圍能夠覆蓋到鍋。範圍和維度由 Wireless Transmitter 負責，而非鍋：為它裝上 $(thing)範圍升級$()，鍋便能達到與該網路上任何其他無線裝置完全相同的距離。",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "烹飪",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "手動放入食材，它的表現與原版烹飪鍋完全一致。$(br2)或者打開 $(thing)配方面板$() 並點擊一個配方：鍋會抽取一份的量。$(thing)Shift+點擊$() 則會一次抽取它所能容納的最大數量。$(br2)食材 $(o)優先取自你的物品欄$()，然後才是網路。",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "取用",
+  "entry.refineddelight.wireless_cooking_pot.serving": "烹飪好的餐點會積存在鍋內，最多 $(thing)64$() 份，無論該餐點自身的堆疊上限有多小。$(br2)只有在提供了配方所需的 $(thing)盛裝容器$() 後，它們才會取出：將碗或瓶放入容器槽，或按下 $(thing)請求$() 按鈕從網路中抽取。$(br2)破壞鍋時，任何等待中的餐點都會隨之一同帶走。",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "電池",
+  "entry.refineddelight.wireless_cooking_pot.battery": "鍋自帶電池，可透過任意 $(thing)Forge Energy$() 來源充能，包括接入已放置的鍋側面的 $(thing)能量線纜$()。$(br2)它 $(o)只為網路存取付費$()：從你自己物品欄中取用的物品是免費的，烹飪本身也不耗費任何電力。保持連結會產生少量的空閒耗電。$(br2)破壞並重新放置鍋後，電池和綁定都會保留。"
+}

@@ -1,0 +1,33 @@
+{
+  "itemGroup.refineddelight": "Refined Delight",
+  "block.refineddelight.wireless_cooking_pot": "Marmite sans-fil",
+  "gui.refineddelight.recipes": "Recettes",
+  "tooltip.refineddelight.bound": "Liée au réseau Refined Storage",
+  "tooltip.refineddelight.unbound": "Non liée à un réseau",
+  "tooltip.refineddelight.stored_energy": "Énergie stockée : %s/%s FE (%s%%)",
+  "tooltip.refineddelight.linked": "Liée",
+  "tooltip.refineddelight.unlinked": "Non liée",
+
+  "config.jade.plugin_refineddelight.wireless_cooking_pot": "Marmite sans-fil",
+
+  "jei.refineddelight.wireless_cooking_pot.1": "Une marmite de Farmer's Delight qui puise ses ingrédients dans un réseau Refined Storage. Elle a toujours besoin d'une source de chaleur en dessous pour cuisiner.",
+  "jei.refineddelight.wireless_cooking_pot.2": "Liez-la avec Accroupissement + clic droit sur n'importe quel bloc de votre réseau Refined Storage. Le réseau a besoin d'un Transmetteur sans-fil à portée pour que la marmite se connecte. Choisissez une recette dans le panneau et la marmite puise tout ce dont elle a besoin, d'abord dans votre inventaire, puis dans le réseau.",
+  "jei.refineddelight.wireless_cooking_pot.3": "Les plats restent dans la marmite jusqu'à ce que vous lui fournissiez des récipients de service, à la main ou avec le bouton de demande. Seuls les objets tirés du réseau consomment de la batterie. Rechargez la batterie depuis n'importe quelle source FE, ou avec un câble d'énergie contre le côté d'une marmite placée.",
+
+  "book.refineddelight.guide.name": "Refined Delight",
+  "book.refineddelight.guide.landing": "La cuisine Farmer's Delight, reliée à un réseau Refined Storage. $(br2)Tout ce que fait la marmite classique, plus les ingrédients à la demande depuis le stockage.",
+  "category.refineddelight.main.name": "Refined Delight",
+  "category.refineddelight.main.description": "La Marmite sans-fil : liaison, cuisson et service.",
+
+  "entry.refineddelight.wireless_cooking_pot.name": "Marmite sans-fil",
+  "entry.refineddelight.wireless_cooking_pot.intro": "La $(item)Marmite sans-fil$() est une marmite de Farmer's Delight qui peut puiser ses ingrédients dans un réseau Refined Storage.$(br2)Elle reste une marmite : il lui faut une $(thing)source de chaleur$() en dessous, et elle cuisine les mêmes recettes à la même vitesse.",
+  "entry.refineddelight.wireless_cooking_pot.craft": "Fabriquée à partir d'une marmite et des pièces d'une Grille sans-fil.",
+  "entry.refineddelight.wireless_cooking_pot.link.title": "La lier",
+  "entry.refineddelight.wireless_cooking_pot.link": "Tenez la marmite et faites $(thing)Accroupissement + clic droit$() sur n'importe quel bloc de votre réseau Refined Storage, le contrôleur, un câble, n'importe quel appareil. Cela indique seulement à la marmite $(o)quel réseau$() utiliser, alors choisissez quelque chose qui restera en place.$(br2)Vous devez vous accroupir : un simple clic droit ouvre plutôt l'écran de ce bloc.$(br2)Pour vraiment se connecter, le réseau a besoin d'un $(thing)Transmetteur sans-fil$() dont la portée couvre la marmite. La portée et la dimension sont l'affaire du transmetteur, pas de la marmite : équipez-le d'$(thing)améliorations de portée$() et la marmite atteint exactement aussi loin que n'importe quel autre appareil sans-fil de ce réseau.",
+  "entry.refineddelight.wireless_cooking_pot.cooking.title": "Cuisson",
+  "entry.refineddelight.wireless_cooking_pot.cooking": "Chargez les ingrédients à la main et elle se comporte exactement comme la marmite classique.$(br2)Ou ouvrez le $(thing)panneau de recettes$() et cliquez sur une recette : la marmite puise une seule portion. Le $(thing)Maj-clic$() en puise autant qu'elle peut en contenir à la fois.$(br2)Les ingrédients viennent $(o)d'abord de votre inventaire$(), puis du réseau.",
+  "entry.refineddelight.wireless_cooking_pot.serving.title": "Service",
+  "entry.refineddelight.wireless_cooking_pot.serving": "Les plats cuisinés s'accumulent dans la marmite, jusqu'à $(thing)64$(), aussi petite que soit la taille de pile du plat.$(br2)Ils ne sortent que lorsque le $(thing)récipient de service$() de la recette est fourni : placez des bols ou des bouteilles dans l'emplacement de récipient, ou appuyez sur le bouton de $(thing)demande$() pour les tirer du réseau.$(br2)Cassez la marmite et tout plat en attente voyage à l'intérieur.",
+  "entry.refineddelight.wireless_cooking_pot.battery.title": "Batterie",
+  "entry.refineddelight.wireless_cooking_pot.battery": "La marmite porte sa propre batterie, rechargée depuis n'importe quelle source de $(thing)Forge Energy$(), y compris un $(thing)câble d'énergie$() branché sur le côté d'une marmite placée.$(br2)Elle paie $(o)uniquement l'accès au réseau$() : les objets pris dans votre propre inventaire sont gratuits, et cuisiner en soi ne coûte rien. Maintenir la liaison ouverte consomme un léger courant de veille.$(br2)La batterie et la liaison survivent toutes deux au fait de casser et replacer la marmite."
+}
