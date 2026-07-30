@@ -2,7 +2,7 @@
 
 All notable changes to **Refined Delight** are listed here.
 
-## 1.0.3
+## 1.1.0
 
 You can now power a placed Wireless Cooking Pot from energy cables. Run any Forge Energy cable (Mekanism, Flux, and the like) into one of its sides and it charges the battery and keeps it topped, so a stationary pot never runs down; pick it up and it runs on the stored charge as before. The pot still charges from any FE charger too.
 
