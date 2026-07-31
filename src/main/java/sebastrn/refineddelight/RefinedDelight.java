@@ -14,12 +14,12 @@ import sebastrn.refineddelight.config.ServerConfig;
 import sebastrn.refineddelight.item.WirelessCookingPotItem;
 
 /**
- * Refined Delight — cook Farmer's Delight meals straight from a Refined Storage network.
+ * Refined Delight, cook Farmer's Delight meals straight from a Refined Storage network.
  *
  * <p>Adds the <em>Wireless Cooking Pot</em>: a Farmer's-Delight-style cooking pot that still needs a heat source below
  * it to cook, but draws its ingredients from a Refined Storage network it binds to wirelessly (sneak + right-click any
  * block of that network), paying for that network access out of its own battery. Reach then comes from the network's
- * Wireless Transmitters, whose range and dimension rules — including any RSInfinityBooster upgrades — are honoured
+ * Wireless Transmitters, whose range and dimension rules, including any RSInfinityBooster upgrades, are honoured
  * automatically. It does not extend or modify Farmer's Delight; it only reads FD's cooking recipes and reacts to FD's
  * heat-source tags.
  */
@@ -45,7 +45,7 @@ public final class RefinedDelight {
     /**
      * Expose the Wireless Cooking Pot's battery as a Forge energy store so it charges from any FE source: the ITEM cap
      * lets it charge in a player's inventory (wireless chargers, an FE charging slot), and the BLOCK cap lets a placed
-     * pot be charged by energy cables (Mekanism, Flux, any FE transport) — which is also what makes those cables
+     * pot be charged by energy cables (Mekanism, Flux, any FE transport), which is also what makes those cables
      * visually connect to it.
      */
     private void registerCapabilities(RegisterCapabilitiesEvent event) {
@@ -63,7 +63,7 @@ public final class RefinedDelight {
 
     /**
      * Hand our probe provider to The One Probe, if it is installed. The {@link ModList} check comes first so the addon
-     * class — and with it every TOP type it references — is never loaded when TOP is absent, keeping TOP optional.
+     * class, and with it every TOP type it references, is never loaded when TOP is absent, keeping TOP optional.
      */
     private void enqueueIMC(InterModEnqueueEvent event) {
         if (ModList.get().isLoaded(TheOneProbeAddon.MOD_ID)) {

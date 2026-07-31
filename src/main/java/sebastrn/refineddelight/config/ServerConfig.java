@@ -34,7 +34,7 @@ public class ServerConfig {
 
             // The three energy defaults are deliberately the SAME NUMBERS as Applied Delight's, so the two pots behave
             // identically out of the box: one full battery buys 10 000 network pulls, and an idle link lasts ~2.8 h.
-            // (AE and FE are different units — AE2 converts at ~2 FE per AE — so this is numeric parity, not a
+            // (AE and FE are different units, AE2 converts at ~2 FE per AE, so this is numeric parity, not a
             // thermodynamic conversion. It is the predictable choice; scale RD's values if a pack wants FE to bite.)
             batteryCapacity = builder
                     .comment("Battery capacity of the Wireless Cooking Pot, in Forge Energy (FE). Charge it from any FE",
@@ -48,7 +48,7 @@ public class ServerConfig {
 
             idleDrainPerTick = builder
                     .comment("FE drained from the pot's battery every tick while it holds a live link to the network,",
-                            "even when idle — keeping the connection open is not free. When the battery can't pay, the",
+                            "even when idle, keeping the connection open is not free. When the battery can't pay, the",
                             "pot drops offline until it is recharged. Set to 0 to make an open link free.")
                     .defineInRange("idleDrainPerTick", 1L, 0L, Long.MAX_VALUE);
 

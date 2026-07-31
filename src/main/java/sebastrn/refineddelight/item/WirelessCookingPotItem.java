@@ -35,7 +35,7 @@ import java.util.Locale;
 public class WirelessCookingPotItem extends BlockItem {
 
     /**
-     * Key (within CUSTOM_DATA) for the GlobalPos of the bound network node — any Refined Storage network block. It
+     * Key (within CUSTOM_DATA) for the GlobalPos of the bound network node, any Refined Storage network block. It
      * identifies which <em>network</em> the pot uses; reach is judged separately, by that network's Wireless
      * Transmitters (see {@code WirelessCookingPotBlockEntity#isReachable}).
      */
@@ -132,7 +132,7 @@ public class WirelessCookingPotItem extends BlockItem {
      * Sneak + right-clicking any Refined Storage network block binds the pot to that network; other blocks place it.
      *
      * <p>Every RS network node's block entity implements {@link NetworkItemTargetBlockEntity} (they all share
-     * {@code AbstractBaseNetworkNodeContainerBlockEntity}), so the controller, a cable or any device works — the stored
+     * {@code AbstractBaseNetworkNodeContainerBlockEntity}), so the controller, a cable or any device works, the stored
      * position only identifies the <em>network</em>. <strong>Sneaking is required</strong> by vanilla's interaction
      * order: on a plain right-click the RS block's own screen opens and the item's {@code useOn} never runs.
      */
@@ -157,8 +157,8 @@ public class WirelessCookingPotItem extends BlockItem {
      * Mirrors what Applied Delight shows (which in turn mirrors AE2's Wireless Terminal): an energy line, then the link
      * state in green/red. The lines are built here as public statics so the Jade HUD renders exactly the same text.
      *
-     * <p>Refined Storage has its own convention for this — {@code EnergyItemHelper.addTooltip}, a STABLE common-api
-     * interface — but it reads energy out of RS's own energy component, whereas this pot keeps a long under
+     * <p>Refined Storage has its own convention for this, {@code EnergyItemHelper.addTooltip}, a STABLE common-api
+     * interface, but it reads energy out of RS's own energy component, whereas this pot keeps a long under
      * {@code CUSTOM_DATA}. Adopting RS's helper therefore means migrating the storage format first; until then this
      * keeps parity with Applied Delight.
      */
@@ -166,12 +166,12 @@ public class WirelessCookingPotItem extends BlockItem {
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> lines, TooltipFlag flag) {
         super.appendHoverText(stack, context, lines, flag);
         lines.add(energyLine(getStoredEnergy(stack), capacity()));
-        // The item can only know whether a transmitter is bound, not whether a placed pot could reach the network — so
+        // The item can only know whether a transmitter is bound, not whether a placed pot could reach the network, so
         // it shows Linked (bound) or Unlinked, never the Offline middle state.
         lines.add(linkLine(getBoundTransmitter(stack) != null ? 2 : 0));
     }
 
-    /** "Stored Energy: 0.67M/1.6M FE (41.89%)" — the shape AE2 uses, so both mods read alike. */
+    /** "Stored Energy: 0.67M/1.6M FE (41.89%)", the shape AE2 uses, so both mods read alike. */
     public static Component energyLine(long stored, long capacity) {
         double percent = capacity <= 0L ? 0.0 : stored * 100.0 / capacity;
         return Component.translatable("tooltip.refineddelight.stored_energy",

@@ -23,7 +23,7 @@ import sebastrn.refineddelight.item.WirelessCookingPotItem;
  * <p>Jade discovers this class by scanning for {@link WailaPlugin}; nothing in the mod references it. Jade is therefore
  * a soft dependency (compileOnly), and none of this loads when Jade is absent.
  *
- * <p>The values travel through {@link IServerDataProvider} because the pot's energy and link are server-side state —
+ * <p>The values travel through {@link IServerDataProvider} because the pot's energy and link are server-side state, 
  * the block entity does not sync them to the client on its own, so reading the client copy here would show nothing.
  */
 @WailaPlugin
